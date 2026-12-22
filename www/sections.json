@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "code": "01",
+    "conv_key": "01",
+    "conversion": "44-47-44-47",
+    "title": "Sección #01",
+    "summary": "DJ-NAZA Sección #01. Convergencia: 44-47-44-47."
+  },
+  {
+    "id": 2,
+    "code": "02",
+    "conv_key": "02",
+    "conversion": "44-45-44-45",
+    "title": "Sección #02",
+    "summary": "DJ-NAZA Sección #02. Convergencia: 44-45-44-45."
+  },
+  {
+    "id": 3,
+    "code": "03",
+    "conv_key": "03",
+    "conversion": "44-48-44-48",
+    "title": "Sección #03",
+    "summary": "DJ-NAZA Sección #03. Convergencia: 44-48-44-48."
+  },
+  {
+    "id": 4,
+    "code": "04",
+    "conv_key": "04",
+    "conversion": "44-40-44-40",
+    "title": "Sección #04",
+    "summary": "DJ-NAZA Sección #04. Convergencia: 44-40-44-40."
+  },
+  {
+    "id": 5,
+    "code": "05",
+    "conv_key": "05",
+    "conversion": "44-42-44-42",
+    "title": "Sección #05",
+    "summary": "DJ-NAZA Sección #05. Convergencia: 44-42-44-42."
+  },
+  {
+    "id": 6,
+    "code": "06",
+    "conv_key": "06",
+    "conversion": "44-49-44-49",
+    "title": "Sección #06",
+    "summary": "DJ-NAZA Sección #06. Convergencia: 44-49-44-49."
+  },
+  {
+    "id": 7,
+    "code": "07",
+    "conv_key": "07",
+    "conversion": "44-41-44-41",
+    "title": "Sección #07",
+    "summary": "DJ-NAZA Sección #07. Convergencia: 44-41-44-41."
+  },
+  {
+    "id": 8,
+    "code": "08",
+    "conv_key": "08",
+    "conversion": "44-43-44-43",
+    "title": "Sección #08",
+    "summary": "DJ-NAZA Sección #08. Convergencia: 44-43-44-43."
+  },
+  {
+    "id": 9,
+    "code": "09",
+    "conv_key": "09",
+    "conversion": "44-46-44-46",
+    "title": "Sección #09",
+    "summary": "DJ-NAZA Sección #09. Convergencia: 44-46-44-46."
+  },
+  {
+    "id": 10,
+    "code": "10",
+    "conv_key": "10",
+    "conversion": "44-74-74-44",
+    "title": "Sección #10",
+    "summary": "DJ-NAZA Sección #10. Convergencia: 44-74-74-44."
+  },
+  {
+    "id": 11,
+    "code": "11",
+    "conv_key": "11",
+    "conversion": "44-77-74-47",
+    "title": "Sección #11",
+    "summary": "DJ-NAZA Sección #11. Convergencia: 44-77-74-47."
+  },
+  {
+    "id": 12,
+    "code": "12",
+    "conv_key": "12",
+    "conversion": "44-75-74-45",
+    "title": "Sección #12",
+    "summary": "DJ-NAZA Sección #12. Convergencia: 44-75-74-45."
+  },
+  {
+    "id": 13,
+    "code": "13",
+    "conv_key": "13",
+    "conversion": "44-78-74-48",
+    "title": "Sección #13",
+    "summary": "DJ-NAZA Sección #13. Convergencia: 44-78-74-48."
+  },
+  {
+    "id": 14,
+    "code": "14",
+    "conv_key": "14",
+    "conversion": "44-07-04-47",
+    "title": "Sección #14",
+    "summary": "DJ-NAZA Sección #14. Convergencia: 44-07-04-47."
+  },
+  {
+    "id": 15,
+    "code": "15",
+    "conv_key": "15",
+    "conversion": "44-72-74-42",
+    "title": "Sección #15",
+    "summary": "DJ-NAZA Sección #15. Convergencia: 44-72-74-42."
+  },
+  {
+    "id": 16,
+    "code": "16",
+    "conv_key": "16",
+    "conversion": "44-79-74-49",
+    "title": "Sección #16",
+    "summary": "DJ-NAZA Sección #16. Convergencia: 44-79-74-49."
+  },
+  {
+    "id": 17,
+    "code": "17",
+    "conv_key": "17",
+    "conversion": "44-71-74-41",
+    "title": "Sección #17",
+    "summary": "DJ-NAZA Sección #17. Convergencia: 44-71-74-41."
+  },
+  {
+    "id": 18,
+    "code": "18",
+    "conv_key": "18",
+    "conversion": "44-73-74-43",
+    "title": "Sección #18",
+    "summary": "DJ-NAZA Sección #18. Convergencia: 44-73-74-43."
+  },
+  {
+    "id": 19,
+    "code": "19",
+    "conv_key": "19",
+    "conversion": "44-76-74-46",
+    "title": "Sección #19",
+    "summary": "DJ-NAZA Sección #19. Convergencia: 44-76-74-46."
+  },
+  {
+    "id": 20,
+    "code": "20",
+    "conv_key": "20",
+    "conversion": "44-20-24-40",
+    "title": "Sección #20",
+    "summary": "DJ-NAZA Sección #20. Convergencia: 44-20-24-40."
+  },
+  {
+    "id": 21,
+    "code": "21",
+    "conv_key": "21",
+    "conversion": "44-57-54-47",
+    "title": "Sección #21",
+    "summary": "DJ-NAZA Sección #21. Convergencia: 44-57-54-47."
+  },
+  {
+    "id": 22,
+    "code": "22",
+    "conv_key": "22",
+    "conversion": "44-55-54-45",
+    "title": "Sección #22",
+    "summary": "DJ-NAZA Sección #22. Convergencia: 44-55-54-45."
+  },
+  {
+    "id": 23,
+    "code": "23",
+    "conv_key": "23",
+    "conversion": "44-58-54-48",
+    "title": "Sección #23",
+    "summary": "DJ-NAZA Sección #23. Convergencia: 44-58-54-48."
+  },
+  {
+    "id": 24,
+    "code": "24",
+    "conv_key": "24",
+    "conversion": "44-50-54-40",
+    "title": "Sección #24",
+    "summary": "DJ-NAZA Sección #24. Convergencia: 44-50-54-40."
+  },
+  {
+    "id": 25,
+    "code": "25",
+    "conv_key": "25",
+    "conversion": "44-52-54-42",
+    "title": "Sección #25",
+    "summary": "DJ-NAZA Sección #25. Convergencia: 44-52-54-42."
+  },
+  {
+    "id": 26,
+    "code": "26",
+    "conv_key": "26",
+    "conversion": "44-59-54-49",
+    "title": "Sección #26",
+    "summary": "DJ-NAZA Sección #26. Convergencia: 44-59-54-49."
+  },
+  {
+    "id": 27,
+    "code": "27",
+    "conv_key": "27",
+    "conversion": "44-51-54-41",
+    "title": "Sección #27",
+    "summary": "DJ-NAZA Sección #27. Convergencia: 44-51-54-41."
+  },
+  {
+    "id": 28,
+    "code": "28",
+    "conv_key": "28",
+    "conversion": "44-53-54-43",
+    "title": "Sección #28",
+    "summary": "DJ-NAZA Sección #28. Convergencia: 44-53-54-43."
+  },
+  {
+    "id": 29,
+    "code": "29",
+    "conv_key": "29",
+    "conversion": "44-56-54-46",
+    "title": "Sección #29",
+    "summary": "DJ-NAZA Sección #29. Convergencia: 44-56-54-46."
+  },
+  {
+    "id": 30,
+    "code": "30",
+    "conv_key": "30",
+    "conversion": "44-84-44-84",
+    "title": "Sección #30",
+    "summary": "DJ-NAZA Sección #30. Convergencia: 44-84-44-84."
+  },
+  {
+    "id": 31,
+    "code": "31",
+    "conv_key": "31",
+    "conversion": "44-87-84-47",
+    "title": "Sección #31",
+    "summary": "DJ-NAZA Sección #31. Convergencia: 44-87-84-47."
+  },
+  {
+    "id": 32,
+    "code": "32",
+    "conv_key": "32",
+    "conversion": "44-85-84-45",
+    "title": "Sección #32",
+    "summary": "DJ-NAZA Sección #32. Convergencia: 44-85-84-45."
+  },
+  {
+    "id": 33,
+    "code": "33",
+    "conv_key": "33",
+    "conversion": "44-88-84-48",
+    "title": "Sección #33",
+    "summary": "DJ-NAZA Sección #33. Convergencia: 44-88-84-48."
+  },
+  {
+    "id": 34,
+    "code": "34",
+    "conv_key": "34",
+    "conversion": "44-80-84-40",
+    "title": "Sección #34",
+    "summary": "DJ-NAZA Sección #34. Convergencia: 44-80-84-40."
+  },
+  {
+    "id": 35,
+    "code": "35",
+    "conv_key": "35",
+    "conversion": "44-82-84-42",
+    "title": "Sección #35",
+    "summary": "DJ-NAZA Sección #35. Convergencia: 44-82-84-42."
+  },
+  {
+    "id": 36,
+    "code": "36",
+    "conv_key": "36",
+    "conversion": "44-89-84-49",
+    "title": "Sección #36",
+    "summary": "DJ-NAZA Sección #36. Convergencia: 44-89-84-49."
+  },
+  {
+    "id": 37,
+    "code": "37",
+    "conv_key": "37",
+    "conversion": "44-81-84-41",
+    "title": "Sección #37",
+    "summary": "DJ-NAZA Sección #37. Convergencia: 44-81-84-41."
+  },
+  {
+    "id": 38,
+    "code": "38",
+    "conv_key": "38",
+    "conversion": "44-83-84-43",
+    "title": "Sección #38",
+    "summary": "DJ-NAZA Sección #38. Convergencia: 44-83-84-43."
+  },
+  {
+    "id": 39,
+    "code": "39",
+    "conv_key": "39",
+    "conversion": "44-86-84-46",
+    "title": "Sección #39",
+    "summary": "DJ-NAZA Sección #39. Convergencia: 44-86-84-46."
+  },
+  {
+    "id": 40,
+    "code": "40",
+    "conv_key": "40",
+    "conversion": "44-04-04-44",
+    "title": "Sección #40",
+    "summary": "DJ-NAZA Sección #40. Convergencia: 44-04-04-44."
+  },
+  {
+    "id": 41,
+    "code": "41",
+    "conv_key": "41",
+    "conversion": "44-70-74-40",
+    "title": "Sección #41",
+    "summary": "DJ-NAZA Sección #41. Convergencia: 44-70-74-40."
+  },
+  {
+    "id": 42,
+    "code": "42",
+    "conv_key": "42",
+    "conversion": "44-05-04-45",
+    "title": "Sección #42",
+    "summary": "DJ-NAZA Sección #42. Convergencia: 44-05-04-45."
+  },
+  {
+    "id": 43,
+    "code": "43",
+    "conv_key": "43",
+    "conversion": "44-08-04-48",
+    "title": "Sección #43",
+    "summary": "DJ-NAZA Sección #43. Convergencia: 44-08-04-48."
+  },
+  {
+    "id": 44,
+    "code": "44",
+    "conv_key": "44",
+    "conversion": "44-00-04-40",
+    "title": "Sección #44",
+    "summary": "DJ-NAZA Sección #44. Convergencia: 44-00-04-40."
+  },
+  {
+    "id": 45,
+    "code": "45",
+    "conv_key": "45",
+    "conversion": "44-02-04-42",
+    "title": "Sección #45",
+    "summary": "DJ-NAZA Sección #45. Convergencia: 44-02-04-42."
+  },
+  {
+    "id": 46,
+    "code": "46",
+    "conv_key": "46",
+    "conversion": "44-09-04-49",
+    "title": "Sección #46",
+    "summary": "DJ-NAZA Sección #46. Convergencia: 44-09-04-49."
+  },
+  {
+    "id": 47,
+    "code": "47",
+    "conv_key": "47",
+    "conversion": "44-01-04-41",
+    "title": "Sección #47",
+    "summary": "DJ-NAZA Sección #47. Convergencia: 44-01-04-41."
+  },
+  {
+    "id": 48,
+    "code": "48",
+    "conv_key": "48",
+    "conversion": "44-03-04-43",
+    "title": "Sección #48",
+    "summary": "DJ-NAZA Sección #48. Convergencia: 44-03-04-43."
+  },
+  {
+    "id": 49,
+    "code": "49",
+    "conv_key": "49",
+    "conversion": "44-06-04-46",
+    "title": "Sección #49",
+    "summary": "DJ-NAZA Sección #49. Convergencia: 44-06-04-46."
+  },
+  {
+    "id": 50,
+    "code": "50",
+    "conv_key": "50",
+    "conversion": "44-24-24-44",
+    "title": "Sección #50",
+    "summary": "DJ-NAZA Sección #50. Convergencia: 44-24-24-44."
+  },
+  {
+    "id": 51,
+    "code": "51",
+    "conv_key": "51",
+    "conversion": "44-27-24-47",
+    "title": "Sección #51",
+    "summary": "DJ-NAZA Sección #51. Convergencia: 44-27-24-47."
+  },
+  {
+    "id": 52,
+    "code": "52",
+    "conv_key": "52",
+    "conversion": "44-25-24-45",
+    "title": "Sección #52",
+    "summary": "DJ-NAZA Sección #52. Convergencia: 44-25-24-45."
+  },
+  {
+    "id": 53,
+    "code": "53",
+    "conv_key": "53",
+    "conversion": "44-28-24-48",
+    "title": "Sección #53",
+    "summary": "DJ-NAZA Sección #53. Convergencia: 44-28-24-48."
+  },
+  {
+    "id": 54,
+    "code": "54",
+    "conv_key": "54",
+    "conversion": "44-20-24-40",
+    "title": "Sección #54",
+    "summary": "DJ-NAZA Sección #54. Convergencia: 44-20-24-40."
+  },
+  {
+    "id": 55,
+    "code": "55",
+    "conv_key": "55",
+    "conversion": "44-22-24-42",
+    "title": "Sección #55",
+    "summary": "DJ-NAZA Sección #55. Convergencia: 44-22-24-42."
+  },
+  {
+    "id": 56,
+    "code": "56",
+    "conv_key": "56",
+    "conversion": "44-29-24-49",
+    "title": "Sección #56",
+    "summary": "DJ-NAZA Sección #56. Convergencia: 44-29-24-49."
+  },
+  {
+    "id": 57,
+    "code": "57",
+    "conv_key": "57",
+    "conversion": "44-21-24-41",
+    "title": "Sección #57",
+    "summary": "DJ-NAZA Sección #57. Convergencia: 44-21-24-41."
+  },
+  {
+    "id": 58,
+    "code": "58",
+    "conv_key": "58",
+    "conversion": "44-23-24-43",
+    "title": "Sección #58",
+    "summary": "DJ-NAZA Sección #58. Convergencia: 44-23-24-43."
+  },
+  {
+    "id": 59,
+    "code": "59",
+    "conv_key": "59",
+    "conversion": "44-26-24-46",
+    "title": "Sección #59",
+    "summary": "DJ-NAZA Sección #59. Convergencia: 44-26-24-46."
+  },
+  {
+    "id": 60,
+    "code": "60",
+    "conv_key": "60",
+    "conversion": "44-94-44-94",
+    "title": "Sección #60",
+    "summary": "DJ-NAZA Sección #60. Convergencia: 44-94-44-94."
+  },
+  {
+    "id": 61,
+    "code": "61",
+    "conv_key": "61",
+    "conversion": "44-97-94-47",
+    "title": "Sección #61",
+    "summary": "DJ-NAZA Sección #61. Convergencia: 44-97-94-47."
+  },
+  {
+    "id": 62,
+    "code": "62",
+    "conv_key": "62",
+    "conversion": "44-95-94-45",
+    "title": "Sección #62",
+    "summary": "DJ-NAZA Sección #62. Convergencia: 44-95-94-45."
+  },
+  {
+    "id": 63,
+    "code": "63",
+    "conv_key": "63",
+    "conversion": "44-98-94-48",
+    "title": "Sección #63",
+    "summary": "DJ-NAZA Sección #63. Convergencia: 44-98-94-48."
+  },
+  {
+    "id": 64,
+    "code": "64",
+    "conv_key": "64",
+    "conversion": "44-90-94-40",
+    "title": "Sección #64",
+    "summary": "DJ-NAZA Sección #64. Convergencia: 44-90-94-40."
+  },
+  {
+    "id": 65,
+    "code": "65",
+    "conv_key": "65",
+    "conversion": "44-92-94-42",
+    "title": "Sección #65",
+    "summary": "DJ-NAZA Sección #65. Convergencia: 44-92-94-42."
+  },
+  {
+    "id": 66,
+    "code": "66",
+    "conv_key": "66",
+    "conversion": "44-99-94-49",
+    "title": "Sección #66",
+    "summary": "DJ-NAZA Sección #66. Convergencia: 44-99-94-49."
+  },
+  {
+    "id": 67,
+    "code": "67",
+    "conv_key": "67",
+    "conversion": "44-91-94-41",
+    "title": "Sección #67",
+    "summary": "DJ-NAZA Sección #67. Convergencia: 44-91-94-41."
+  },
+  {
+    "id": 68,
+    "code": "68",
+    "conv_key": "68",
+    "conversion": "44-93-94-43",
+    "title": "Sección #68",
+    "summary": "DJ-NAZA Sección #68. Convergencia: 44-93-94-43."
+  },
+  {
+    "id": 69,
+    "code": "69",
+    "conv_key": "69",
+    "conversion": "44-96-94-46",
+    "title": "Sección #69",
+    "summary": "DJ-NAZA Sección #69. Convergencia: 44-96-94-46."
+  },
+  {
+    "id": 70,
+    "code": "70",
+    "conv_key": "70",
+    "conversion": "44-14-14-44",
+    "title": "Sección #70",
+    "summary": "DJ-NAZA Sección #70. Convergencia: 44-14-14-44."
+  },
+  {
+    "id": 71,
+    "code": "71",
+    "conv_key": "71",
+    "conversion": "44-17-14-47",
+    "title": "Sección #71",
+    "summary": "DJ-NAZA Sección #71. Convergencia: 44-17-14-47."
+  },
+  {
+    "id": 72,
+    "code": "72",
+    "conv_key": "72",
+    "conversion": "44-15-14-45",
+    "title": "Sección #72",
+    "summary": "DJ-NAZA Sección #72. Convergencia: 44-15-14-45."
+  },
+  {
+    "id": 73,
+    "code": "73",
+    "conv_key": "73",
+    "conversion": "44-18-14-48",
+    "title": "Sección #73",
+    "summary": "DJ-NAZA Sección #73. Convergencia: 44-18-14-48."
+  },
+  {
+    "id": 74,
+    "code": "74",
+    "conv_key": "74",
+    "conversion": "44-10-14-40",
+    "title": "Sección #74",
+    "summary": "DJ-NAZA Sección #74. Convergencia: 44-10-14-40."
+  },
+  {
+    "id": 75,
+    "code": "75",
+    "conv_key": "75",
+    "conversion": "44-12-14-42",
+    "title": "Sección #75",
+    "summary": "DJ-NAZA Sección #75. Convergencia: 44-12-14-42."
+  },
+  {
+    "id": 76,
+    "code": "76",
+    "conv_key": "76",
+    "conversion": "44-19-14-49",
+    "title": "Sección #76",
+    "summary": "DJ-NAZA Sección #76. Convergencia: 44-19-14-49."
+  },
+  {
+    "id": 77,
+    "code": "77",
+    "conv_key": "77",
+    "conversion": "44-11-14-41",
+    "title": "Sección #77",
+    "summary": "DJ-NAZA Sección #77. Convergencia: 44-11-14-41."
+  },
+  {
+    "id": 78,
+    "code": "78",
+    "conv_key": "78",
+    "conversion": "44-13-14-43",
+    "title": "Sección #78",
+    "summary": "DJ-NAZA Sección #78. Convergencia: 44-13-14-43."
+  },
+  {
+    "id": 79,
+    "code": "79",
+    "conv_key": "79",
+    "conversion": "44-16-14-46",
+    "title": "Sección #79",
+    "summary": "DJ-NAZA Sección #79. Convergencia: 44-16-14-46."
+  },
+  {
+    "id": 80,
+    "code": "80",
+    "conv_key": "80",
+    "conversion": "44-34-34-44",
+    "title": "Sección #80",
+    "summary": "DJ-NAZA Sección #80. Convergencia: 44-34-34-44."
+  },
+  {
+    "id": 81,
+    "code": "81",
+    "conv_key": "81",
+    "conversion": "44-37-34-47",
+    "title": "Sección #81",
+    "summary": "DJ-NAZA Sección #81. Convergencia: 44-37-34-47."
+  },
+  {
+    "id": 82,
+    "code": "82",
+    "conv_key": "82",
+    "conversion": "44-35-34-45",
+    "title": "Sección #82",
+    "summary": "DJ-NAZA Sección #82. Convergencia: 44-35-34-45."
+  },
+  {
+    "id": 83,
+    "code": "83",
+    "conv_key": "83",
+    "conversion": "44-38-34-48",
+    "title": "Sección #83",
+    "summary": "DJ-NAZA Sección #83. Convergencia: 44-38-34-48."
+  },
+  {
+    "id": 84,
+    "code": "84",
+    "conv_key": "84",
+    "conversion": "44-30-34-40",
+    "title": "Sección #84",
+    "summary": "DJ-NAZA Sección #84. Convergencia: 44-30-34-40."
+  },
+  {
+    "id": 85,
+    "code": "85",
+    "conv_key": "85",
+    "conversion": "44-32-34-42",
+    "title": "Sección #85",
+    "summary": "DJ-NAZA Sección #85. Convergencia: 44-32-34-42."
+  },
+  {
+    "id": 86,
+    "code": "86",
+    "conv_key": "86",
+    "conversion": "44-39-34-49",
+    "title": "Sección #86",
+    "summary": "DJ-NAZA Sección #86. Convergencia: 44-39-34-49."
+  },
+  {
+    "id": 87,
+    "code": "87",
+    "conv_key": "87",
+    "conversion": "44-31-34-41",
+    "title": "Sección #87",
+    "summary": "DJ-NAZA Sección #87. Convergencia: 44-31-34-41."
+  },
+  {
+    "id": 88,
+    "code": "88",
+    "conv_key": "88",
+    "conversion": "44-33-34-43",
+    "title": "Sección #88",
+    "summary": "DJ-NAZA Sección #88. Convergencia: 44-33-34-43."
+  },
+  {
+    "id": 89,
+    "code": "89",
+    "conv_key": "89",
+    "conversion": "44-36-34-46",
+    "title": "Sección #89",
+    "summary": "DJ-NAZA Sección #89. Convergencia: 44-36-34-46."
+  },
+  {
+    "id": 90,
+    "code": "90",
+    "conv_key": "90",
+    "conversion": "44-64-64-44",
+    "title": "Sección #90",
+    "summary": "DJ-NAZA Sección #90. Convergencia: 44-64-64-44."
+  },
+  {
+    "id": 91,
+    "code": "91",
+    "conv_key": "91",
+    "conversion": "44-67-64-47",
+    "title": "Sección #91",
+    "summary": "DJ-NAZA Sección #91. Convergencia: 44-67-64-47."
+  },
+  {
+    "id": 92,
+    "code": "92",
+    "conv_key": "92",
+    "conversion": "44-65-64-45",
+    "title": "Sección #92",
+    "summary": "DJ-NAZA Sección #92. Convergencia: 44-65-64-45."
+  },
+  {
+    "id": 93,
+    "code": "93",
+    "conv_key": "93",
+    "conversion": "44-68-64-48",
+    "title": "Sección #93",
+    "summary": "DJ-NAZA Sección #93. Convergencia: 44-68-64-48."
+  },
+  {
+    "id": 94,
+    "code": "94",
+    "conv_key": "94",
+    "conversion": "44-60-64-40",
+    "title": "Sección #94",
+    "summary": "DJ-NAZA Sección #94. Convergencia: 44-60-64-40."
+  },
+  {
+    "id": 95,
+    "code": "95",
+    "conv_key": "95",
+    "conversion": "44-62-64-42",
+    "title": "Sección #95",
+    "summary": "DJ-NAZA Sección #95. Convergencia: 44-62-64-42."
+  },
+  {
+    "id": 96,
+    "code": "96",
+    "conv_key": "96",
+    "conversion": "44-69-64-49",
+    "title": "Sección #96",
+    "summary": "DJ-NAZA Sección #96. Convergencia: 44-69-64-49."
+  },
+  {
+    "id": 97,
+    "code": "97",
+    "conv_key": "97",
+    "conversion": "44-61-64-41",
+    "title": "Sección #97",
+    "summary": "DJ-NAZA Sección #97. Convergencia: 44-61-64-41."
+  },
+  {
+    "id": 98,
+    "code": "98",
+    "conv_key": "98",
+    "conversion": "44-63-64-43",
+    "title": "Sección #98",
+    "summary": "DJ-NAZA Sección #98. Convergencia: 44-63-64-43."
+  },
+  {
+    "id": 99,
+    "code": "99",
+    "conv_key": "99",
+    "conversion": "44-66-64-46",
+    "title": "Sección #99",
+    "summary": "DJ-NAZA Sección #99. Convergencia: 44-66-64-46."
+  },
+  {
+    "id": 100,
+    "code": "100",
+    "conv_key": "00",
+    "conversion": "44-44-44-44",
+    "title": "Sección #100",
+    "summary": "DJ-NAZA Sección #100. Convergencia: 44-44-44-44."
+  }
+]
