@@ -1,53 +1,220 @@
-<script>
-  const ALLOWED_PINS = ['8193', '9813', '1983', '1929', '1999'];
-  let currentPin = '', codesData = {}, sectionsData = [];
-
-  function buildFallbackCodes() {
-    const out = {};
-    const pairs = [
-      ['01','44-47-44-47'],['02','44-45-44-45'],['03','44-48-44-48'],['04','44-40-44-40'],['05','44-42-44-42'],
-      ['06','44-49-44-49'],['07','44-41-44-41'],['08','44-43-44-43'],['09','44-46-44-46'],['00','44-44-44-44']
-    ];
-    for (let i = 1; i <= 100; i++) {
-      const k = i === 100 ? '00' : String(i).padStart(2, '0');
-      out[k] = '44-44-44-44';
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>DJ-NAZA Numerología</title>
+  <meta name="theme-color" content="#0b0f14" />
+  <style>
+    :root {
+      --bg: #0b0f14; --card: #131a22; --card-2: #19222d;
+      --text: #f3f6fa; --muted: #9fb0c3; --gold: #f0b90b;
+      --emerald: #10b981; --whatsapp: #25d366; --border: rgba(255,255,255,0.09);
     }
-    for (const [k, v] of pairs) out[k] = v;
-    return out;
-  }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); padding-bottom: 84px; }
+    header { position: sticky; top: 0; z-index: 20; background: #0b0f14; border-bottom: 1px solid var(--border); padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; }
+    .brand { font-weight: 800; color: var(--gold); }
+    main { padding: 16px; max-width: 720px; margin: 0 auto; }
+    .view { display: none; }
+    .view.active { display: block; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; width: 100%; border: 0; border-radius: 12px; padding: 13px 16px; font-weight: 700; text-decoration: none; cursor: pointer; }
+    .btn-wa { background: var(--whatsapp); color: #07130b; }
+    .btn-gold { background: var(--gold); color: #121006; }
+    .btn-dark { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .num-pill { min-width: 44px; height: 34px; border-radius: 8px; background: rgba(240,185,11,0.14); color: var(--gold); border: 1px solid rgba(240,185,11,0.35); font-weight: 800; cursor: pointer; }
+    input { width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--card-2); color: var(--text); margin-bottom: 10px; }
+    .code-row { display: flex; justify-content: space-between; padding: 10px 12px; border-bottom: 1px solid var(--border); font-family: monospace; cursor: pointer; }
+    nav.bottom { position: fixed; bottom: 0; left: 0; right: 0; background: #0b0f14; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(4, 1fr); padding: 8px 6px; z-index: 30; }
+    nav.bottom button { background: none; border: 0; color: var(--muted); font-weight: 700; padding: 8px 4px; cursor: pointer; }
+    nav.bottom button.active { color: var(--gold); }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.72); display: none; align-items: flex-end; justify-content: center; z-index: 50; }
+    .modal-backdrop.open { display: flex; }
+    .modal { width: 100%; max-width: 720px; background: var(--card); border-top-left-radius: 20px; border-top-right-radius: 20px; padding: 20px; }
+    .conv-box { font-family: monospace; font-size: 1.25rem; font-weight: 800; color: var(--emerald); background: var(--card-2); padding: 14px; border-radius: 12px; text-align: center; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <header><div class="brand">DJ-NAZA NUMEROLOGÍA</div></header>
+  <main>
+    <section id="view-inicio" class="view active">
+      <div class="card">
+        <h1>DJ-NAZA</h1>
+        <p>Libro de 100 secciones, convergencias al tocar cada número y códigos protegidos.</p>
+        <a class="btn btn-wa" href="https://wa.me/18297508193?text=Hola%20DJ-NAZA" target="_blank" rel="noopener">WhatsApp +1 829-750-8193</a>
+      </div>
+      <div class="grid-2">
+        <button class="btn btn-gold" type="button" onclick="switchTab('libro')">El Libro</button>
+        <button class="btn btn-dark" type="button" onclick="switchTab('codigos')">🔑 Códigos</button>
+      </div>
+    </section>
 
-  function buildFallbackSections() {
-    return Array.from({ length: 100 }, (_, idx) => {
-      const i = idx + 1;
-      const code = String(i).padStart(2, '0');
-      const key = i === 100 ? '00' : code;
-      const conv = codesData[key] || '44-44-44-44';
-      return {
-        title: `Sección #${code}`,
-        code,
-        conversion: conv,
-        summary: `Seguimiento del número ${code}. Toca el botón para ver su convergencia.`
-      };
-    });
-  }
+    <section id="view-libro" class="view">
+      <div class="card">
+        <h2>El Libro (100)</h2>
+        <input id="search-libro" placeholder="Buscar sección (ej. 01, 23, 45, 67)..." oninput="renderLibro()" />
+      </div>
+      <div id="libro-list"></div>
+    </section>
 
-  async function init() {
-    codesData = buildFallbackCodes();
-    sectionsData = buildFallbackSections();
-    try {
-      const cRes = await fetch('./codes.json');
-      if (cRes.ok) codesData = await cRes.json();
-    } catch (_) {}
-    try {
-      const sRes = await fetch('./sections.json');
-      if (sRes.ok) {
-        const parsed = await sRes.json();
-        if (Array.isArray(parsed) && parsed.length) sectionsData = parsed;
+    <section id="view-codigos" class="view">
+      <div id="codes-locked" class="card">
+        <h2>🔑 Códigos Bloqueados</h2>
+        <div class="conv-box" id="pin-hint">PIN: ----</div>
+        <a id="wa-pin-link" class="btn btn-wa" style="margin-bottom:10px;" target="_blank" rel="noopener">Enviar PIN por WhatsApp</a>
+        <input id="pin-input" type="password" maxlength="4" placeholder="PIN de 4 dígitos" />
+        <div class="grid-2">
+          <button class="btn btn-gold" type="button" onclick="unlockCodes()">Desbloquear</button>
+          <button class="btn btn-dark" type="button" onclick="rotatePin()">Cambiar PIN</button>
+        </div>
+        <p id="pin-msg"></p>
+      </div>
+      <div id="codes-unlocked" class="card" style="display:none;">
+        <button class="btn btn-dark" type="button" style="margin-bottom:10px;" onclick="lockCodes()">🔒 Bloquear</button>
+        <input id="search-codes" placeholder="Filtrar código..." oninput="renderCodes()" />
+        <div id="codes-list"></div>
+      </div>
+    </section>
+
+    <section id="view-eq" class="view">
+      <div class="card"><h2>Equivalencias</h2><p>1↔7 · 2↔5 · 3↔8 · 4↔0 · 6↔9</p></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal-backdrop" onclick="if(event.target===this) closeModal()">
+    <div class="modal">
+      <h3 id="modal-title">--</h3>
+      <div class="conv-box" id="modal-conv">--</div>
+      <a id="modal-wa" class="btn btn-wa" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <button class="btn btn-dark" type="button" style="margin-top:10px;" onclick="closeModal()">Cerrar</button>
+    </div>
+  </div>
+
+  <nav class="bottom">
+    <button id="tab-inicio" class="active" type="button" onclick="switchTab('inicio')">Inicio</button>
+    <button id="tab-libro" type="button" onclick="switchTab('libro')">Libro</button>
+    <button id="tab-codigos" type="button" onclick="switchTab('codigos')">🔑 Códigos</button>
+    <button id="tab-eq" type="button" onclick="switchTab('eq')">Equiv.</button>
+  </nav>
+
+  <script>
+    const ALLOWED_PINS = ['8193', '9813', '1983', '1929', '1999'];
+    const FALLBACK_CODES = {
+      "01":"44-47-44-47","02":"44-45-44-45","03":"44-48-44-48","04":"44-40-44-40","05":"44-42-44-42",
+      "06":"44-49-44-49","07":"44-41-44-41","08":"44-43-44-43","09":"44-46-44-46","10":"44-74-74-44",
+      "11":"44-77-74-47","12":"44-75-74-45","13":"44-78-74-48","14":"44-07-04-47","15":"44-72-74-42",
+      "16":"44-79-74-49","17":"44-71-74-41","18":"44-73-74-43","19":"44-76-74-46","20":"44-20-24-40",
+      "21":"44-57-54-47","22":"44-55-54-45","23":"44-58-54-48","24":"44-50-54-40","25":"44-52-54-42",
+      "26":"44-59-54-49","27":"44-51-54-41","28":"44-53-54-43","29":"44-56-54-46","30":"44-84-44-84",
+      "31":"44-87-84-47","32":"44-85-84-45","33":"44-88-84-48","34":"44-80-84-40","35":"44-82-84-42",
+      "36":"44-89-84-49","37":"44-81-84-41","38":"44-83-84-43","39":"44-86-84-46","40":"44-04-04-44",
+      "41":"44-70-74-40","42":"44-05-04-45","43":"44-08-04-48","44":"44-00-04-40","45":"44-02-04-42",
+      "46":"44-09-04-49","47":"44-01-04-41","48":"44-03-04-43","49":"44-06-04-46","50":"44-24-24-44",
+      "51":"44-27-24-47","52":"44-25-24-45","53":"44-28-24-48","54":"44-20-24-40","55":"44-22-24-42",
+      "56":"44-29-24-49","57":"44-21-24-41","58":"44-23-24-43","59":"44-26-24-46","60":"44-94-44-94",
+      "61":"44-97-94-47","62":"44-95-94-45","63":"44-98-94-48","64":"44-90-94-40","65":"44-92-94-42",
+      "66":"44-99-94-49","67":"44-91-94-41","68":"44-93-94-43","69":"44-96-94-46","70":"44-14-14-44",
+      "71":"44-17-14-47","72":"44-15-14-45","73":"44-18-14-48","74":"44-10-14-40","75":"44-12-14-42",
+      "76":"44-19-14-49","77":"44-11-14-41","78":"44-13-14-43","79":"44-16-14-46","80":"44-34-34-44",
+      "81":"44-37-34-47","82":"44-35-34-45","83":"44-38-34-48","84":"44-30-34-40","85":"44-32-34-42",
+      "86":"44-39-34-49","87":"44-31-34-41","88":"44-33-34-43","89":"44-36-34-46","90":"44-64-64-44",
+      "91":"44-67-64-47","92":"44-65-64-45","93":"44-68-64-48","94":"44-60-64-40","95":"44-62-64-42",
+      "96":"44-69-64-49","97":"44-61-64-41","98":"44-63-64-43","99":"44-66-64-46","00":"44-44-44-44"
+    };
+    let currentPin = '', codesData = { ...FALLBACK_CODES }, sectionsData = [];
+
+    function buildSections() {
+      return Array.from({ length: 100 }, (_, i) => {
+        const num = i + 1;
+        const code = String(num).padStart(2, '0');
+        const key = num === 100 ? '00' : code;
+        const conv = codesData[key] || '44-44-44-44';
+        return { title: `Sección #${code}`, code, conversion: conv, summary: `Convergencia: ${conv}` };
+      });
+    }
+
+    function switchTab(name) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.querySelectorAll('nav.bottom button').forEach(b => b.classList.remove('active'));
+      const view = document.getElementById('view-' + name);
+      const tab = document.getElementById('tab-' + name);
+      if (view) view.classList.add('active');
+      if (tab) tab.classList.add('active');
+      if (name === 'libro') renderLibro();
+      if (name === 'codigos') renderCodes();
+    }
+
+    function rotatePin() {
+      currentPin = ALLOWED_PINS[Math.floor(Math.random() * ALLOWED_PINS.length)];
+      document.getElementById('pin-hint').textContent = 'PIN: ' + currentPin;
+      document.getElementById('wa-pin-link').href = `https://wa.me/18297508193?text=${encodeURIComponent('Clave DJ-NAZA: ' + currentPin)}`;
+      document.getElementById('pin-msg').textContent = '';
+    }
+
+    function unlockCodes() {
+      const v = document.getElementById('pin-input').value.trim();
+      if (v === currentPin || ALLOWED_PINS.includes(v)) {
+        document.getElementById('codes-locked').style.display = 'none';
+        document.getElementById('codes-unlocked').style.display = 'block';
+        renderCodes();
+      } else {
+        document.getElementById('pin-msg').textContent = 'PIN incorrecto.';
       }
-    } catch (_) {}
-    sectionsData = buildFallbackSections().map((fb, idx) => ({ ...fb, ...(sectionsData[idx] || {}) }));
-    rotatePin();
-    renderLibro();
-    renderCodes();
-  }
-</script>
+    }
+
+    function lockCodes() {
+      document.getElementById('codes-unlocked').style.display = 'none';
+      document.getElementById('codes-locked').style.display = 'block';
+      rotatePin();
+    }
+
+    function renderLibro() {
+      const q = (document.getElementById('search-libro').value || '').trim();
+      const list = sectionsData.filter(s => !q || s.code.includes(q) || s.title.includes(q));
+      document.getElementById('libro-list').innerHTML = list.map(s =>
+        `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;"><strong>${s.title}</strong><button class="num-pill" type="button" onclick="openConv('${s.code}','${s.conversion}')">${s.code}</button></div><p>${s.summary}</p></div>`
+      ).join('');
+    }
+
+    function renderCodes() {
+      const q = (document.getElementById('search-codes').value || '').trim();
+      document.getElementById('codes-list').innerHTML = Object.entries(codesData)
+        .filter(([k]) => !q || k.includes(q))
+        .map(([k, v]) => `<div class="code-row" onclick="openConv('${k}','${v}')"><strong>${k}</strong><span>${v}</span></div>`)
+        .join('');
+    }
+
+    function openConv(num, conv) {
+      document.getElementById('modal-title').textContent = `Número #${num}`;
+      document.getElementById('modal-conv').textContent = `${num} = ${conv}`;
+      document.getElementById('modal-wa').href = `https://wa.me/18297508193?text=${encodeURIComponent(`DJ-NAZA ${num} = ${conv}`)}`;
+      document.getElementById('modal').classList.add('open');
+    }
+
+    function closeModal() { document.getElementById('modal').classList.remove('open'); }
+
+    async function init() {
+      sectionsData = buildSections();
+      try {
+        const cRes = await fetch('./codes.json');
+        if (cRes.ok) codesData = { ...FALLBACK_CODES, ...(await cRes.json()) };
+      } catch (_) {}
+      sectionsData = buildSections();
+      try {
+        const sRes = await fetch('./sections.json');
+        if (sRes.ok) {
+          const parsed = await sRes.json();
+          if (Array.isArray(parsed) && parsed.length) sectionsData = parsed;
+        }
+      } catch (_) {}
+      rotatePin();
+      renderLibro();
+      renderCodes();
+    }
+
+    init();
+  </script>
+</body>
+</html>
