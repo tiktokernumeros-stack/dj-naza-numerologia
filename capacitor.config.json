@@ -1,0 +1,8 @@
+{
+  "appId": "com.djnaza.numerologia",
+  "appName": "DJ-NAZA Numerología",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
